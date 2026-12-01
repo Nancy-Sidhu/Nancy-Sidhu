@@ -32,21 +32,29 @@ I am passionate about transforming data into meaningful insights, solving busine
 - Interactive Power BI dashboards
 - Sales trends and regional performance analysis
 - DAX, Power Query and sales forecasting
+- Collaborative Mission Ready project
 
-### Gaming Industry Revenue and Customer Engagement Analysis
-- SQL-based analysis of relational datasets
-- Revenue, genre and customer engagement analysis
-- Generative AI-assisted SQL development and validation
+### [Gaming Industry Revenue and Customer Engagement Analysis](https://github.com/Nancy-Sidhu/gaming-industry-sql-analysis)
+- SQL and MySQL database analysis
+- Revenue, publisher and customer engagement analysis
+- Joins, aggregations and window functions
 
-### Retail Sales Data Analysis and Visualisation
-- Data cleaning, integration and exploratory data analysis
-- Python, Pandas, Matplotlib and Seaborn
-- Sales trends and business insights
+### [Retail Sales Data Analysis and Visualisation](https://github.com/Nancy-Sidhu/retail-sales-python-analysis)
+- Exploratory data analysis using Python and Pandas
+- Data cleaning, transformation and visualisation
+- Matplotlib, Seaborn and Microsoft Fabric
+
+### [Employee Data Analysis](https://github.com/Nancy-Sidhu/employee-data-analysis)
+- Employee data exploration using Python and Pandas
+- Missing value handling and descriptive statistics
+- Department-wise salary analysis
 
 ### House Price Prediction
-- Exploratory data analysis and predictive modelling
 - Multiple Linear Regression and Random Forest
-- Model evaluation using RMSE and Microsoft Fabric
+- Exploratory data analysis and predictive modelling
+- Model performance evaluation using RMSE
+- Python, Scikit-learn and Microsoft Fabric
+- Collaborative Mission Ready project
 
 ## Education
 
