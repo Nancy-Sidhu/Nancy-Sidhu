@@ -28,7 +28,7 @@ I am passionate about transforming data into meaningful insights, solving busine
 
 ## Data Analytics Projects
 
-### Retail Sales Performance Analysis and Forecasting
+### [Retail Sales Performance Analysis and Forecasting](https://github.com/Nancy-Sidhu/retail-sales-power-bi-dashboard)
 - Interactive Power BI dashboards
 - Sales trends and regional performance analysis
 - DAX, Power Query and sales forecasting
@@ -46,10 +46,10 @@ I am passionate about transforming data into meaningful insights, solving busine
 
 ### [Employee Data Analysis](https://github.com/Nancy-Sidhu/employee-data-analysis)
 - Employee data exploration using Python and Pandas
-- Missing value handling and descriptive statistics
-- Department-wise salary analysis
+- Descriptive statistics and data visualisation
+- Microsoft Fabric
 
-### House Price Prediction
+### [House Price Prediction](https://github.com/Nancy-Sidhu/house-price-prediction)
 - Multiple Linear Regression and Random Forest
 - Exploratory data analysis and predictive modelling
 - Model performance evaluation using RMSE
